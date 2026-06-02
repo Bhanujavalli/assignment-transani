@@ -1,0 +1,124 @@
+<html>
+    <head>
+        <style>
+            .spin{
+                border: solid rgb(199, 195, 195) 16px;
+                border-top: solid blue 16px;
+                border-radius: 50%;
+                height: 100px;
+                width: 100px;
+                animation: spin 2s linear  infinite;
+            }
+            @keyframes spin{
+                0%{transform: rotate(0deg);}
+                100%{transform: rotate(360deg);}
+            }
+            .ball{
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                border-radius: 50%;
+                animation: move 2s alternate linear infinite;
+            }
+            @keyframes move{
+                100%{transform: translateX(400px);}
+            }
+            #w{
+                animation: bounce 2s infinite alternate;
+                color: brown;
+                
+
+
+            }
+             #e{
+                animation: bounce 2s infinite alternate 1s;
+                color: red;
+            }
+             #c{
+                animation: bounce 2s infinite alternate 1.5s;
+                color: aqua;
+            }
+             #o{
+                animation: bounce 2s infinite alternate 0.5s;
+                color: rgb(126, 104, 76);
+            }
+             #l{
+                animation: bounce 2s infinite alternate 0.7s;
+                color: blue;
+            }
+             #m{
+                animation: bounce 2s infinite alternate 0.2s;
+                color: blueviolet;
+            }
+             @keyframes bounce{
+                100%{transform: translatey(100px);}
+            }
+            .text{
+                display: flex;
+                font-size: large;
+                
+            }
+            .traffic{
+                display: flex;
+                margin-top: 100px;
+            }
+            .red{
+                
+                width: 100px;
+                height: 100px;
+                background-color: black;
+                border-radius: 50%;
+                animation: blinkred 9s infinite;
+            }
+            .yellow{
+                
+                width: 100px;
+                height: 100px;
+                background-color: black;
+                border-radius: 50%;
+                animation: blinkyellow 9s infinite;
+                animation-delay: 3s;
+            }
+            .green{
+                
+                width: 100px;
+                height: 100px;
+                background-color: black;
+                border-radius: 50%;
+                animation: blinkgreen 9s infinite;
+                animation-delay: 6s;
+            }
+            @keyframes blinkred {
+                0%,49%{background-color: red;}
+                50%,100%{background-color:black;}
+            }
+            @keyframes blinkyellow {
+                0%,49%{background-color: yellow;}
+                50%,100%{background-color:black;}
+            }
+            @keyframes blinkgreen {
+                0%,49%{background-color: green;}
+                50%,100%{background-color:black;}
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="spin"></div>
+        <div class="ball"></div>
+        <div class="text">
+            <p id="w">w</p>
+            <p id="e">e</p>
+            <p id="l">l</p>
+            <p id="c">c</p>
+            <p id="o">o</p>
+            <p id="m">m</p>
+            <p id="e">e</p>
+        </div>
+        <div class="traffic">
+            <div class="red"></div>
+            <div class="yellow"></div>
+            <div class="green"></div>
+        </div>
+    </body>
+</html>

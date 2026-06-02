@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <style>
+           
+            .container{
+                display: flex;
+                gap :50px;
+                margin: 200px;
+                
+                align-items: center;
+              
+
+            }
+            @media  screen and (max-width:768px) {
+                .container{
+                    display: flex;
+                    flex-direction: column;
+                }
+                
+            }
+            img{
+                width: 200px;
+                height: 200px;
+                transition: all 1s;
+               
+            }
+            
+            img:hover{
+                transform: scale(1.2);
+            }
+             button{
+                background-color: blue;
+                transition: all 0.5;
+            }
+            button:hover{
+                background-color: green;
+                transform: scale(1.1);
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="container">
+            
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpPp6VENcHhJXAn4V23mQpfl3Dj99rsdEOXQ&s" alt="product">
+            
+            <div class="details">
+                <p>veggies</p>
+                <p>1000</p>
+                <button>Buy</button>
+            </div>
+        </div>
+    </body>
+</html>

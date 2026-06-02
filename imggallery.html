@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                gap: 50px;
+            }
+            img{
+                max-width: 100%;
+                height: auto;
+                
+                
+            }
+           
+            @media  screen and (max-width:767px) {
+                .container{
+                    display: grid;
+                    grid-template-columns: 1fr;
+                }
+            }
+             
+            @media  screen and (max-width:1023px) and (min-width:768px) {
+                .container{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                }
+            }
+           
+
+
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <img src="img1.png" alt="img1">
+            <img src="img2.png" alt="img2">
+            <img src="img3.png" alt="img3">
+            <img src="img4.png" alt="img4">
+            <img src="img5.png" alt="img5">
+            <img src="img6.png" alt="img6">
+            <img src="img7.png" alt="img7">
+            <img src="img8.png" alt="img8">
+        </div>
+    </body>
+</html>

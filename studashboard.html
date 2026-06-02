@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <style>
+            .c{
+                display: flex;
+                gap: 50px;
+                border: solid ;
+            }
+            @media screen and (max-width:767px){
+                
+                #side{
+                    visibility: hidden;
+                }
+            }
+
+        </style>
+    </head>
+    <body>
+        <nav class="container">
+            <a href="#">Home</a>
+            <a href="#">about</a>
+            <a href="#">services</a>
+            <a href="#">contact</a>
+        </nav>
+        <div class="c">
+        <div id="side">sidebar</div>
+        <div>content</div>
+        </div>
+    </body>
+</html>
